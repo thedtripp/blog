@@ -5,6 +5,8 @@ pubDate: 'Nov 29 2026 09:00'
 imageHeadline: 'Starlink sales tightened after report'
 imageTag: 'Starlink'
 imageExpression: 'eyebrow'
+heroImage: '../../assets/post-images/iran-starlink-report-spacex-tightened-sales.png'
+imageTheme: 'red'
 ---
 
 As of Nov 29, 2026, a Washington Post story reports that Iran used SpaceX's Starlink in military operations against the United States. [TechCrunch's summary](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/) (Nov 28) is the only source I read for this post, so everything below is the Post's reporting as relayed there. None of it is confirmed by the Pentagon.
