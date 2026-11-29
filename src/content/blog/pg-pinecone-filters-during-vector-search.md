@@ -5,6 +5,8 @@ pubDate: 'Nov 29 2026 13:00'
 imageHeadline: '136 MB index vs 2 GB HNSW'
 imageTag: 'Postgres vectors'
 imageExpression: 'eyebrow'
+heroImage: '../../assets/post-images/pg-pinecone-filters-during-vector-search.png'
+imageTheme: 'purple'
 ---
 
 Pinecone announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without a Pinecone account. [InfoQ's write-up](https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/) (Nov 29) summarizes Pinecone's own blog post. The performance figures below are Pinecone's benchmarks and, per that write-up, have not been independently verified yet.
