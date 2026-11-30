@@ -5,6 +5,8 @@ pubDate: 'Nov 30 2026 09:00'
 imageHeadline: 'Rocket shuts down Dec 31'
 imageTag: 'Vibe coding'
 imageExpression: 'point'
+heroImage: '../../assets/post-images/rocket-vibe-coding-shutdown-dec-31.png'
+imageTheme: 'blue'
 ---
 
 As of Nov 30, 2026, Rocket, an Indian AI startup that competed with Lovable and Replit in vibe-coding tools, says it will shut down on December 31. If your team has anything built on it, the deadline matters more than the funding story. This post covers what [TechCrunch's report](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/) says, and the numbers below are the company's own unless noted.
