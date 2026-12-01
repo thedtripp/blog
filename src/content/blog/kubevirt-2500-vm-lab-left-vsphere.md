@@ -5,6 +5,8 @@ pubDate: 'Dec 01 2026 13:00'
 imageHeadline: '2,500 test VMs left vSphere, tests unchanged'
 imageTag: 'KubeVirt'
 imageExpression: 'thumbs_up'
+heroImage: '../../assets/post-images/kubevirt-2500-vm-lab-left-vsphere.png'
+imageTheme: 'red'
 ---
 
 [A CNCF blog post by KubeVirtBMC maintainers](https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/) (Nov 30) describes an unnamed adopter that rebuilt its test lab on Kubernetes after vSphere licensing moved to a subscription model. The lab was about 10 team-owned vSphere clusters, about 300 hosts and about 2,500 test VMs. The interesting part is not the VM move. It is the thing most migrations forget.
