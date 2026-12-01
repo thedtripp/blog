@@ -5,6 +5,8 @@ pubDate: 'Dec 01 2026 09:00'
 imageHeadline: 'RSA-2048 rumor vs. what Anthropic published'
 imageTag: 'Cryptography'
 imageExpression: 'squint'
+heroImage: '../../assets/post-images/anthropic-says-ai-has-not-broken-current-encryption.png'
+imageTheme: 'green'
 ---
 
 As of Dec 1, 2026, the rumor that an Anthropic model had cracked RSA-2048 is not supported by what has been published. [The Verge's report](https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world) walks through how a weekend of speculation ended, and what the published material actually says.
