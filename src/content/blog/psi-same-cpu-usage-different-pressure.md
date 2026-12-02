@@ -5,6 +5,8 @@ pubDate: 'Dec 02 2026 09:00'
 imageHeadline: '2001m CPU, 0.33% vs 99.63% pressure'
 imageTag: 'Kubernetes PSI'
 imageExpression: 'point'
+heroImage: '../../assets/post-images/psi-same-cpu-usage-different-pressure.png'
+imageTheme: 'purple'
 ---
 
 Nitin Ware, who works on latency-sensitive AI inference services, wrote up a small experiment on the [Kubernetes blog](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/) (Dec 1). He ran the same busy workload in different configurations on a node restricted to two CPUs. In the first two runs, `kubectl top` showed the node using 2001m of CPU, so both CPUs were fully busy. CPU pressure was 0.33% in one run and 99.63% in the other.
