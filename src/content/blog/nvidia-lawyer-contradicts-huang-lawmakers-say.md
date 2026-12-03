@@ -5,6 +5,8 @@ pubDate: 'Dec 3 2026 09:00'
 imageHeadline: 'Senators gave Nvidia until Dec 14'
 imageTag: 'Nvidia'
 imageExpression: 'confused'
+heroImage: '../../assets/post-images/nvidia-lawyer-contradicts-huang-lawmakers-say.png'
+imageTheme: 'blue'
 ---
 
 As of Dec 3, 2026, House committee leaders say Nvidia's general counsel contradicted its CEO in closed-door interviews about chip exports. The accounts below come from lawmakers speaking to reporters, as relayed by [The Verge](https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview), [TechCrunch](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/) and the [BBC](https://www.bbc.co.uk/news/articles/cw1l0r63np6qo). The transcripts have not been released. This post covers only the compliance side of the story.
