@@ -7,6 +7,7 @@ const today = new Date();
 
 <footer>
 	&copy; {today.getFullYear()} {AUTHOR_NAME}. All rights reserved.
+	&middot; <a class="quiet-link" href="https://plzbot.me.ddtripp.com/">plzbot.me</a>
 	<div class="social-links">
 		<SocialLinks />
 	</div>
@@ -17,6 +18,14 @@ const today = new Date();
 		background: linear-gradient(var(--gray-gradient)) no-repeat;
 		color: rgb(var(--gray));
 		text-align: center;
+	}
+	.quiet-link {
+		color: inherit;
+		text-decoration: none;
+	}
+	.quiet-link:hover {
+		color: rgb(var(--gray-dark));
+		text-decoration: underline;
 	}
 	.social-links {
 		display: flex;
