@@ -5,6 +5,8 @@ pubDate: 'Dec 08 2026 09:00'
 imageHeadline: 'NYT buys Letterboxd for $330M'
 imageTag: 'Acquisitions'
 imageExpression: 'thinking'
+heroImage: '../../assets/post-images/nyt-letterboxd-330m-stays-free.png'
+imageTheme: 'green'
 ---
 
 On Monday, Dec 7, The New York Times Co. announced it is buying Letterboxd, the social platform where people rate and discuss films, for $330 million in an all-cash deal. If you use the app, the part that matters most is what the company says will not change. This post sticks to what TechCrunch reported as of Dec 7.
