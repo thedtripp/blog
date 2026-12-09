@@ -5,6 +5,8 @@ pubDate: 'Dec 09 2026 09:00'
 imageHeadline: 'Quota for 16 GPUs, zero GPU nodes'
 imageTag: 'Kueue + Karpenter'
 imageExpression: 'squint'
+heroImage: '../../assets/post-images/kueue-karpenter-capacitybuffer-admission.png'
+imageTheme: 'red'
 ---
 
 Jigisha Patil of Amazon wrote on the [Kubernetes blog](https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/) (Dec 8) about a gap between two batch-scheduling tools. Kueue decides when a workload may start. An autoscaler such as Karpenter adds the nodes it needs. Until now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask Karpenter for capacity and wait until it was ready.
