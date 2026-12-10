@@ -5,6 +5,8 @@ pubDate: 'Dec 10 2026 09:00'
 imageHeadline: '4 age checks Ofcom calls effective'
 imageTag: 'UK age checks'
 imageExpression: 'squint'
+heroImage: '../../assets/post-images/ofcom-under-16-age-checks-draft-guidance.png'
+imageTheme: 'purple'
 ---
 
 As of Dec 10, Ofcom has published draft guidance for the UK's planned social media ban for under-16s. The part engineers will care about is the short list of age-check methods it calls "highly effective", and the longer list of methods it says are not. This post sticks to what [the BBC reported](https://www.bbc.co.uk/news/articles/c84gnypv12qxo) about the draft.
