@@ -5,6 +5,8 @@ pubDate: 'Dec 15 2026 09:00'
 imageHeadline: 'GPU cluster resold in 6.5 hours'
 imageTag: 'Cloud GPUs'
 imageExpression: 'eyebrow'
+heroImage: '../../assets/post-images/oracle-resold-microsoft-gpu-cluster-in-6-5-hours.png'
+imageTheme: 'green'
 ---
 
 On Oracle's quarterly earnings call on Monday, Dec 14, co-CEO Clay Magouyrk said Microsoft had wound down a large contract to use Oracle's cloud, and that Oracle resold the capacity almost immediately. As of Dec 15, everything below is Oracle's own account of its own deal. This post sticks to what TechCrunch reported from the call.
