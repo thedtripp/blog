@@ -5,6 +5,8 @@ pubDate: 'Dec 16 2026 09:00'
 imageHeadline: '99.999% accurate billing, no edits in place'
 imageTag: 'Billing'
 imageExpression: 'squint'
+heroImage: '../../assets/post-images/databricks-billing-corrections-append-only.png'
+imageTheme: 'red'
 ---
 
 [Databricks published a write-up](https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine) (Dec 15) of Databricks Billing and Rating (DBAR), the in-house engine that turns billions of daily usage events from AWS, Azure and Google Cloud into one bill. The part worth reading is how it handles the hardest case in billing: the contract changes after the invoice has gone out.
