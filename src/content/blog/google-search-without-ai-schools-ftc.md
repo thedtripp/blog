@@ -5,6 +5,8 @@ pubDate: 'Dec 17 2026 09:00'
 imageHeadline: 'Google: AI-free Search, after $1B FTC deal'
 imageTag: 'Product policy'
 imageExpression: 'smug'
+heroImage: '../../assets/post-images/google-search-without-ai-schools-ftc.png'
+imageTheme: 'purple'
 ---
 
 On Dec 16, Google announced that school administrators will be able to choose a version of Search with no AI Overviews, AI Mode or Lens. A month earlier, Google had said it couldn't do that. The change came with a settlement with the US Federal Trade Commission (FTC). This post sticks to what two news outlets reported, as of Dec 16.
