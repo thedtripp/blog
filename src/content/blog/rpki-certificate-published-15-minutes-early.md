@@ -5,6 +5,8 @@ pubDate: 'Dec 21 2026 09:00'
 imageHeadline: '15 minutes early broke RPKI validation'
 imageTag: 'RPKI'
 imageExpression: 'point'
+heroImage: '../../assets/post-images/rpki-certificate-published-15-minutes-early.png'
+imageTheme: 'blue'
 ---
 
 [Cloudflare's Bryton Herdes and RIPE NCC's Ties de Kock published an analysis](https://blog.cloudflare.com/bgp-during-rpki-outage/) (Dec 18) of what BGP looked like during the Nov 18 RPKI incident. The trigger was small: a certificate that was visible before it was valid. The BGP effects are the more useful part, because they show what failing open does and what some networks do that makes it worse.
