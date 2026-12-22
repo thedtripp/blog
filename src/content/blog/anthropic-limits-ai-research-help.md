@@ -5,6 +5,8 @@ pubDate: 'Dec 22 2026 09:00'
 imageHeadline: 'Opus 5.6 limits help with AI R&D'
 imageTag: 'AI safeguards'
 imageExpression: 'thinking'
+heroImage: '../../assets/post-images/anthropic-limits-ai-research-help.png'
+imageTheme: 'green'
 ---
 
 As of Dec 22, 2026: Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday, and [The Verge's report](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions) says the bigger news came days earlier. Anthropic is blocking its models from helping with more forms of AI research than before, starting with its next model release. Here is what that changes for people who use the models, and where the argument is.
