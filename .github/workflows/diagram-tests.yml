@@ -1,0 +1,26 @@
+name: Diagram tests
+
+# The title images auto_publish.yml builds are drawn by this code.
+
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/post-image/**", "package*.json", ".github/workflows/diagram-tests.yml"]
+  pull_request:
+    paths: ["scripts/post-image/**", "package*.json", ".github/workflows/diagram-tests.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run test:diagram
