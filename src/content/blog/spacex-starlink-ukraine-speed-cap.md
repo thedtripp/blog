@@ -5,6 +5,8 @@ pubDate: 'Dec 24 2026 09:00'
 imageHeadline: '80 mph cap on Ukraine Starlink'
 imageTag: 'Starlink'
 imageExpression: 'confused'
+heroImage: '../../assets/post-images/spacex-starlink-ukraine-speed-cap.png'
+imageTheme: 'red'
 ---
 
 As of Dec 23, SpaceX has confirmed that it limited the speed of Starlink service in Ukraine in October, and says it did so because it found its satellite lines were being used for drone warfare. Ukraine says the cap came without warning. Who made the call is still disputed. This post sticks to what two outlets reported, and most of the claims below are SpaceX's own or Ukraine's own.
