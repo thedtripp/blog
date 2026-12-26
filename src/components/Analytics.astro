@@ -1,0 +1,18 @@
+---
+// Counts visits without cookies. count.js ignores localhost, so a local preview is never counted.
+// The version and its hash are pinned: a changed script would be refused by the browser.
+import { GOATCOUNTER_CODE } from '../consts';
+---
+
+{
+	GOATCOUNTER_CODE && (
+		<script
+			is:inline
+			async
+			data-goatcounter={`https://${GOATCOUNTER_CODE}.goatcounter.com/count`}
+			src="https://gc.zgo.at/count.v5.js"
+			crossorigin="anonymous"
+			integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"
+		/>
+	)
+}

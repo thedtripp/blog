@@ -7,6 +7,7 @@ import FallbackImage from '../assets/default-og.png';
 import { SITE_TITLE } from '../consts';
 import { withBase } from '../lib/url';
 import { Font } from 'astro:assets';
+import Analytics from './Analytics.astro';
 
 interface Props {
 	title: string;
@@ -52,3 +53,5 @@ const { title, description, image = FallbackImage } = Astro.props;
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
+
+<Analytics />
