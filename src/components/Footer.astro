@@ -1,5 +1,5 @@
 ---
-import { AUTHOR_NAME } from '../consts';
+import { AUTHOR_NAME, GOATCOUNTER_CODE } from '../consts';
 import SocialLinks from './SocialLinks.astro';
 
 const today = new Date();
@@ -8,6 +8,14 @@ const today = new Date();
 <footer>
 	&copy; {today.getFullYear()} {AUTHOR_NAME}. All rights reserved.
 	&middot; <a class="quiet-link" href="https://plzbot.me.ddtripp.com/">plzbot.me</a>
+	{
+		GOATCOUNTER_CODE && (
+			<p class="privacy">
+				Visits are counted with <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>,
+				without cookies.
+			</p>
+		)
+	}
 	<div class="social-links">
 		<SocialLinks />
 	</div>
@@ -26,6 +34,13 @@ const today = new Date();
 	.quiet-link:hover {
 		color: rgb(var(--gray-dark));
 		text-decoration: underline;
+	}
+	.privacy {
+		margin: 0.75em 0 0;
+		font-size: 0.8em;
+	}
+	.privacy a {
+		color: inherit;
 	}
 	.social-links {
 		display: flex;
