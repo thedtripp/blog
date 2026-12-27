@@ -16,4 +16,4 @@ export const LINKEDIN_URL = 'https://www.linkedin.com/in/ddtripp';
 
 // Visitor counts (https://www.goatcounter.com, free for a personal site). Put the site code here: the part
 // before `.goatcounter.com` in the account's address. While it is empty, no script is loaded.
-export const GOATCOUNTER_CODE: string = '';
+export const GOATCOUNTER_CODE: string = 'thedtripp';
