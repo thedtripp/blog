@@ -5,6 +5,8 @@ pubDate: 'Dec 28 2026 09:00'
 imageHeadline: '6-week Claude proof, checked by Lean'
 imageTag: 'Formal verification'
 imageExpression: 'squint'
+heroImage: '../../assets/post-images/lean-checks-the-proof-not-the-spec.png'
+imageTheme: 'purple'
 ---
 
 [InfoQ's report](https://www.infoq.com/news/2026/12/lean-code-verification/), published Dec 28, 2026, describes a mathematician's work with Claude and the Lean theorem prover, and argues it offers software teams a way to trust AI-generated work without reading all of it by hand. Here is what the report says, and where it stops.
