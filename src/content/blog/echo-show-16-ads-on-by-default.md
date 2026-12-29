@@ -5,6 +5,8 @@ pubDate: 'Dec 29 2026 09:00'
 imageHeadline: '$499.99 Echo Show, ads on by default'
 imageTag: 'Amazon'
 imageExpression: 'squint'
+heroImage: '../../assets/post-images/echo-show-16-ads-on-by-default.png'
+imageTheme: 'blue'
 ---
 
 [The Verge reviewed Amazon's new Echo Show 16](https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display) on Dec 28, 2026. Most of the review is about hardware and software. The part worth a closer read is a default setting: out of the box, the screen that shows when nobody is touching the device is the one that Amazon says can include ads.
