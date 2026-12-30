@@ -5,6 +5,8 @@ pubDate: 'Dec 30 2026 09:00'
 imageHeadline: '1,800 to 4,800 QPS by allocating less'
 imageTag: 'Kubernetes'
 imageExpression: 'lightbulb'
+heroImage: '../../assets/post-images/kubernetes-api-server-gc-wall-write-throughput.png'
+imageTheme: 'green'
 ---
 
 [The Kubernetes blog's v1.38 post on API server write throughput](https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/) (Dec 29, by Marek Siarkowicz and Jeffrey Ying of Google) argues that when a large cluster slows down, etcd is usually not the culprit anymore. The bottleneck it describes is `kube-apiserver` allocating memory faster than Go's garbage collector can clean up.
