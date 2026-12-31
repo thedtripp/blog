@@ -5,6 +5,8 @@ pubDate: 'Dec 31 2026 09:00'
 imageHeadline: 'Snapchat teen cap: 90 minutes a day'
 imageTag: 'Product Policy'
 imageExpression: 'squint'
+heroImage: '../../assets/post-images/snapchat-90-minute-teen-limit-settlement.png'
+imageTheme: 'red'
 ---
 
 Snap has agreed to cap teens on Snapchat at 90 minutes a day, as part of a settlement with US states over claims that the platform was designed to be addictive for young users. The limit is the headline. The conditions around it are where the engineering work is. I read the [Verge's report](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement) by Emma Roth (updated Dec 30, 2026) and the [BBC's report](https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo) in full. Everything below comes from those two articles.
